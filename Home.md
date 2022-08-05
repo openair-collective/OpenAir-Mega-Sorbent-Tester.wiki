@@ -8,3 +8,13 @@ https://docs.google.com/spreadsheets/d/117K4DvWcfNC1aI-t37GNjIIVYzkrAITuHkb-vXIh
 
 This guide will assume you have all the parts listed in the LOM or equivalents.
 
+
+Here's a flow Diagram of how the MST work:
+
+![](https://raw.githubusercontent.com/openair-collective/OpenAir-Mega-Sorbent-Tester/main/MST-Flow-Diagram.png)
+
+Part 1 will focus on building and connecting all the components for air flow through the MST.
+
+Part 2 will focus on wiring and connecting the electronic components of the MST. 
+
+NOTE: You may have to disconnect some of the components assembled in Part 1 to accomplish the connections for Part 2, but the same would be true if it was assembled the other way around.
