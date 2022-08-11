@@ -2,7 +2,7 @@ Cut 8 short lengths (1ft-2ft) of the airline tubing (LOM:9)
 
 Take the first length of tubing, connect one end to the air pump (LOM:8), the other a 3 way value (LOM:11).
 
-<insert image>
+![](https://github.com/openair-collective/OpenAir-Mega-Sorbent-Tester/raw/main/wiki-images/pump-3way.jpg)
 
 ## Substep 1: The Dry Line
 
@@ -10,7 +10,7 @@ Drill holes two holes (on opposite sides) of one of the airtight food containers
 
 Insert tubing into both holes (approx 1 cm deep) and hot glue them in place to create an airtight seal.
 
-<insert image of hot glue hole) 
+![](https://github.com/openair-collective/OpenAir-Mega-Sorbent-Tester/raw/main/wiki-images/hotglue.jpg)
 
 Connect one tube to the 3 way value attached to the air pump. 
 
