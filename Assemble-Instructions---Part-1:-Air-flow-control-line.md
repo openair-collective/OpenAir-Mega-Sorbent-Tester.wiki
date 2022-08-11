@@ -4,7 +4,7 @@ Take the first length of tubing, connect one end to the air pump (LOM:8), the ot
 
 Use the other length of tubing to connect the moisture trap to one of the K30 Adapters (LOM:3).
 
-<insert image of tube connecting pump to moisture trap, tube connecting moisture trap to adapter>
+![](https://github.com/openair-collective/OpenAir-Mega-Sorbent-Tester/raw/main/wiki-images/K30-mt.jpg)
 
 Later, you will attach the adapter to the K30 (LOM:2).
 
