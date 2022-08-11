@@ -15,4 +15,4 @@ Here's a flow Diagram of how the MST work:
 
 [Assemble Instructions Part 1: Air flow control line](https://github.com/openair-collective/OpenAir-Mega-Sorbent-Tester/wiki/Assemble-Instructions---Part-1:-Air-flow-control-line)
 
-[Assemble Instructions Part 2: Air flow sorbent line](ttps://github.com/openair-collective/OpenAir-Mega-Sorbent-Tester/wiki/Assemble-Instructions-Part-2:-Air-flow-sorbent-line)
+[Assemble Instructions Part 2: Air flow sorbent line](https://github.com/openair-collective/OpenAir-Mega-Sorbent-Tester/wiki/Assemble-Instructions-Part-2:-Air-flow-sorbent-line)
