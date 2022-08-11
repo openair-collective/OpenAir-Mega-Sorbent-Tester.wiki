@@ -30,5 +30,22 @@
 
 5. Fill the moisture chamber with distilled water (LOM:14). The water should cover the airstone, but not reach the outlet tube. Seal the chamber.
 
+## Substep 3: The Sorbet Chamber
 
+1. Drill holes two holes (on opposite sides) of one of the airtight food containers (LOM:15), this will become the sorbent chamber.
+
+2. Insert tubing into both holes (approx 1 cm deep) and hot glue them in place to create an airtight seal.
+
+3. Connect one tube to the 3 way value attached to the dry line and the wet line.
+
+4. Connect the other tube to the unused moisture trap (LOM:4).
+
+
+## Substep 4: Connecting to the Sensors
+
+1. Connect the moisture trap above to the inlet of the flow sensor (LOM:7) with a length of tubing
+
+2. Connect the outlet of the flow sensor to the unused K30 adapter (LOM:3)
+
+You should be all done connecting your airflow through the Mega Sorbent Tester!
 
