@@ -18,7 +18,7 @@ Connect the other tube to a new 3 way valve.
 
 Step Fill the storage container with drierrite (LOM: 15) and seal it.
 
-## # Substep 2: The Wet Line
+## Substep 2: The Wet Line
 
 Drill holes two holes (on opposite sides) of one of the airtight food containers (LOM:15), one close as possible to the bottom leaving just enough clearance for the airstone (LOM:10) to fit between the hole and the bottom), the other close to the top as possible. This will become the moisture chamber.
 
