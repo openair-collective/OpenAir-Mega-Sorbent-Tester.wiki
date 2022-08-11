@@ -1,6 +1,5 @@
-Cut 8 short lengths (1ft-2ft) of the airline tubing (LOM:9)
-
-Take the first length of tubing, connect one end to the air pump (LOM:8), the other a 3 way value (LOM:11).
+1. Cut 8 short lengths (1ft-2ft) of the airline tubing (LOM:9)
+2. Take the first length of tubing, connect one end to the air pump (LOM:8), the other a 3 way value (LOM:11).
 
 ![](https://github.com/openair-collective/OpenAir-Mega-Sorbent-Tester/raw/main/wiki-images/pump-3way.jpg)
 
