@@ -28,7 +28,7 @@ Connect the tube connected to the airstone to the 3 way value attached to the ai
 
 Connect the other tube to the other 3 way valve the Dry line is attached to, this should leave 1 available valve.
 
-Fill the moisture chamber with distilled water (LOM:14). The water should cover the airstone, but not reach the outlet tube.
+Fill the moisture chamber with distilled water (LOM:14). The water should cover the airstone, but not reach the outlet tube. Seal the chamber.
 
 
 
